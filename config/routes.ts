@@ -36,7 +36,14 @@
 		component: './RandomUser',
 		icon: 'ArrowsAltOutlined',
 	},
-
+	{
+		path: '/don-hang',
+		name: 'DonHang',
+		component: './DonHang',
+		icon: 'ShoppingOutlined',
+	},
+	
+  	
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',

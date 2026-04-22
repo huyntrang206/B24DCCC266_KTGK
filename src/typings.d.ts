@@ -17,6 +17,47 @@ declare let ANT_DESIGN_PRO_ONLY_DO_NOT_USE_IN_YOUR_PRODUCTION: 'site' | undefine
 
 declare const REACT_APP_ENV: 'test' | 'dev' | 'pre' | false;
 
+// Extend useModel types to include donhang model
+declare namespace Umi {
+  namespace UseModel {
+    interface Models {
+      donhang: {
+        danhSach: any[];
+        setDanhSach: (value: any[]) => void;
+        record: any;
+        setRecord: (value: any) => void;
+        page: number;
+        setPage: (value: number) => void;
+        limit: number;
+        setLimit: (value: number) => void;
+        loading: boolean;
+        setLoading: (value: boolean) => void;
+        formSubmiting: boolean;
+        setFormSubmiting: (value: boolean) => void;
+        edit: boolean;
+        setEdit: (value: boolean) => void;
+        isView: boolean;
+        setIsView: (value: boolean) => void;
+        visibleForm: boolean;
+        setVisibleForm: (value: boolean) => void;
+        total: number;
+        setTotal: (value: number) => void;
+        getModel: () => Promise<any[]>;
+        getAllModel: () => Promise<any[]>;
+        getByIdModel: (id: string) => Promise<any>;
+        postModel: (values: any) => Promise<any>;
+        putModel: (id: string, values: any) => Promise<any>;
+        deleteModel: (id: string) => Promise<any>;
+        handleEdit: (rec?: any) => void;
+        handleView: (rec?: any) => void;
+        getCustomers: () => any[];
+        getProducts: () => any[];
+        checkOrderCodeExists: (maDonHang: string, excludeId?: string) => boolean;
+      };
+    }
+  }
+}
+
 declare const APP_CONFIG_IP_ROOT: string;
 declare const APP_CONFIG_ONE_SIGNAL_ID: string;
 declare const APP_CONFIG_SENTRY_DSN: string;
